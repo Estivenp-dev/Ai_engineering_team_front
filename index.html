@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Engineering Team</title>
+  <script>
+    // Apply saved theme before first paint to avoid flash
+    try {
+      const ui = JSON.parse(localStorage.getItem('ui-store') || '{}');
+      const theme = ui?.state?.theme ?? 'dark';
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+    } catch {}
+  </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
